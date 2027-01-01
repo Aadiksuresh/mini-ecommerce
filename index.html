@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vantara Mini Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Vantara Store</h1>
+      <span>Mini E-Commerce Capstone</span>
+    </div>
+    <button id="open-cart-btn" class="cart-btn" type="button">
+      Cart (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <main class="layout">
+    <section class="catalog-section">
+      <h2>Featured Menswear &amp; Gear</h2>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <aside class="cart-panel" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="clear-cart-btn" class="link-btn" type="button">Clear</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button id="checkout-btn" class="primary-btn" type="button" disabled>
+          Checkout Preview
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <div id="checkout-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h2 id="modal-title">Order Summary Preview</h2>
+      <p class="modal-note">Practice checkout preview — no payment or card details required.</p>
+      <div id="modal-items" class="modal-items"></div>
+      <div class="total-row modal-total">
+        <span>Subtotal</span>
+        <strong id="modal-subtotal">$0.00</strong>
+      </div>
+      <div class="total-row modal-total">
+        <span>Estimated Tax (5%)</span>
+        <strong id="modal-tax">$0.00</strong>
+      </div>
+      <div class="total-row modal-total grand">
+        <span>Grand Total</span>
+        <strong id="modal-grand">$0.00</strong>
+      </div>
+      <div class="modal-actions">
+        <button id="close-modal-btn" class="secondary-btn" type="button">Keep Shopping</button>
+        <button id="confirm-order-btn" class="primary-btn" type="button">Place Demo Order</button>
+      </div>
+      <p id="order-confirmed" class="confirmed-msg hidden">Demo order placed! Cart has been reset.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
